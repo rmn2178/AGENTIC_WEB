@@ -1,0 +1,22 @@
+{
+  "repos": [
+    {
+      "name": "openai/openai-python",
+      "description": "The official Python library for the OpenAI API"
+    },
+    {
+      "name": "openai/triton",
+      "description": "Development repository for the Triton language and compiler"
+    },
+    {
+      "name": "openai/whisper",
+      "description": "Robust speech recognition via large-scale weak supervision"
+    },
+    {
+      "name": "anthropic/anthropic-sdk-python",
+      "description": "Python client library for the Anthropic API"
+    }
+  ],
+  "issues": [],
+  "prs": []
+}

@@ -1,0 +1,26 @@
+{
+  "name": "agentic-web-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal end-to-end demo of an agentic web compatibility layer: Discovery, Translation, Trust, and Gateway tiers.",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "ts-node src/server.ts",
+    "demo": "ts-node client/demoAgent.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "zod": "^3.23.8",
+    "zod-to-json-schema": "^3.23.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "ts-node": "^10.9.2",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.15"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
